@@ -1,0 +1,31 @@
+{
+ "client_id": "https://nasaltron.github.io/mug-pkjwt-1d8ae4/c.json",
+ "client_name": "mugalatoogin device test",
+ "client_uri": "https://nasaltron.github.io/mug-pkjwt-1d8ae4/",
+ "redirect_uris": [
+  "https://nasaltron.github.io/mug-pkjwt-1d8ae4/cb"
+ ],
+ "grant_types": [
+  "authorization_code",
+  "refresh_token",
+  "urn:ietf:params:oauth:grant-type:device_code"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "private_key_jwt",
+ "token_endpoint_auth_signing_alg": "RS256",
+ "scope": "openid offline_access",
+ "jwks": {
+  "keys": [
+   {
+    "kty": "RSA",
+    "e": "AQAB",
+    "n": "tJWD9H1vIFtlD2oAdv74yCVjVGj56H4satqWsxiHxADw-CB3pldTbenSJ_oXJyoR4zclQgHe98YYWZHZZPE6ssQTa7mtOSEtMpNOm-TtbMXcci8zJQx_tNSgKylioJNoJIo1-Hz86A6DvrkkcogENY8E8I_M8pR5kiZ-yW-GjM1-orhlO7GqS-snMhbPbXvul0EpJy4sEHXZ-cF_JyQYYUoUIsJaTs34uMenbecOpH6KdeIEGVqLispgKpEzbhFFKrqjbVsdqropGQrjlWOPUOGydnijk4Fc_PPkvC9VSJUDieafDIL8EvzI4KVILkQl-wxnGrgvICBhF6_FIWf6qQ",
+    "kid": "k1",
+    "alg": "RS256",
+    "use": "sig"
+   }
+  ]
+ }
+}
